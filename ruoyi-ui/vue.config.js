@@ -29,8 +29,8 @@ module.exports = {
   productionSourceMap: false,
   // webpack-dev-server 相关配置
   devServer: {
-    host: '0.0.0.0',
-    port: port,
+    host: '::',
+    port: 7788,
     open: true,
     proxy: {
       // detail: https://cli.vuejs.org/config/#devserver-proxy
