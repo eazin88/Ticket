@@ -7,6 +7,21 @@ spring:
   application:
     # 应用名称
     name: ticket
+
+  datasource:
+    url: jdbc:mysql://10.0.8.2:3306/ry-config?useSSL=false&serverTimezone=UTC&characterEncoding=utf8
+    username: root
+    password: password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update # 可选：validate | update | create | create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+    show-sql: true
   profiles:
     # 环境配置
     active: dev
@@ -14,10 +29,10 @@ spring:
     nacos:
       discovery:
         # 服务注册地址
-        server-addr: 127.0.0.1:8848
+        server-addr: 10.0.8.2:8848
       config:
         # 配置中心地址
-        server-addr: 127.0.0.1:8848
+        server-addr: 10.0.8.2:8848
         # 配置文件格式
         file-extension: yml
         # 共享配置

@@ -20,6 +20,8 @@ SET FOREIGN_KEY_CHECKS = 0;
 -- ----------------------------
 -- Table structure for config_info
 -- ----------------------------
+use `ry-config`;
+
 DROP TABLE IF EXISTS `config_info`;
 CREATE TABLE `config_info`  (
   `id` bigint(0) NOT NULL AUTO_INCREMENT COMMENT 'id',
